@@ -1,5 +1,5 @@
-- [x] Scaffold models/controllers/views/routes (write tests)
-- Make sure local db working, then check prod db 
+- Scaffold models/controllers/views/routes (write tests)
+- [x] Make sure local db working, then check prod db 
 - Frontend Views
 - Mapbox library? 
 - Yelp API
