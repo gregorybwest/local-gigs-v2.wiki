@@ -3,3 +3,5 @@
 - Frontend Views
 - Mapbox library? 
 - Yelp API
+
+- Nice to have - scrape venue data and create Venue model and store venue data in our database
