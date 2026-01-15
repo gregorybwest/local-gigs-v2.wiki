@@ -11,3 +11,5 @@
 - Nice to have - scrape venue data and create Venue model and store venue data in our database
 
 - Idea - have the map display venues, so user can click and see the venue's schedule
+
+grab users location data - (index based on geolocation?) find closest 10 events from users geolocation data - order by time and display top 10 - if no events returned, expand to 50 miles 
