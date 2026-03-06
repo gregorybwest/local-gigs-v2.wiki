@@ -1,10 +1,11 @@
-- Scaffold models/controllers/views/routes (write tests)
+- [ ] Scaffold models/controllers/views/routes 
+- [ ] Tests
 - [x] Make sure local db working, then check prod db 
-- Frontend Views
-- Mapbox library? 
-- Yelp API
-- Filter for upcoming events - tonight/this week/this month etc... 
-- Only show events/venues with x distance (using user's location) 
+- [ ] Frontend Views
+- [x] Mapbox library? 
+- ~Yelp API~
+- [ ] Filter for upcoming events - tonight/this week/this month etc... 
+- [ ] Only show events/venues with x distance (using user's location) 
 
 Note - scrape data from eventbrite and/or bandsintown for music/all event data - sanitize data - still need to run through map api 
 
